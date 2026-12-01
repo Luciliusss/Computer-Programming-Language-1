@@ -7,20 +7,20 @@ double binom(int n, int x, double p);
 
 int main(void)
 {
-    int n;
-    int x;
-    double p;
+    int n = 10;
+    int x = 0;
+    double p = 0.2;
+    double toplam = 0;
+    double sonuc;
 
-    printf("n: ");
-    scanf("%d", &n);
-    printf("x: ");
-    scanf("%d", &x);
-    printf("p: ");
-    scanf("%lf", &p);
+    for (x = 0; x <= n; x++)
+    {
+        sonuc = binom(n, x, p);
+        toplam += sonuc;
+        printf("Sonuc: %.18lf\n", sonuc);
+    }
 
-    double sonuc = binom(n, x, p);
-
-    printf("Sonuc: %4.lf", sonuc)
+    printf("Toplam: %.18lf\n", toplam);
 }
 
 double binom(int n, int x, double p)
