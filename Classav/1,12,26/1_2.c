@@ -5,6 +5,8 @@ double faktoriyel(int k);
 double kombinasyon(int n, int x);
 double binom(int n, int x, double p);
 
+// TABLOYU CIZDIR
+
 int main(void)
 {
     int n = 10;

@@ -4,7 +4,6 @@ double kombinasyon(int n, int x);
 
 int main(void)
 {
-
     int n;
     int x;
 
