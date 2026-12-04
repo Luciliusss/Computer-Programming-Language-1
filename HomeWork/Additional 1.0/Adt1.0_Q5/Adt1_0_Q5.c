@@ -42,4 +42,4 @@ int main()
     float sonuc = pow(farkKareToplam, 0.5) / pow(xiTyi_Toplam - (xi_Toplam * yi_Toplam), 2);
 
     printf("%f", sonuc);
-}
+} 
