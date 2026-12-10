@@ -2,11 +2,17 @@
 
 void sirala(float x[1000], int k);
 
-int n = 10;
+int n;
+int k;
 
 int main(void)
 {
     float veri[1000];
+
+    printf("n= ");
+    scanf("%d", &n);
+    printf("k= ");
+    scanf("%d", &k);
 
     for (int i = 0; i < n; i++)
     {
@@ -14,7 +20,7 @@ int main(void)
         scanf("%f", &veri[i]);
     }
 
-    sirala(veri, 2);
+    sirala(veri, k);
 
     for (int i = 0; i < n; i++)
     {
@@ -45,7 +51,7 @@ void sirala(float x[1000], int k)
     {
         for (int i = 0; i < n; i++)
         {
-            for (int j = i + 1; j < n - 1; j++)
+            for (int j = i + 1; j < n; j++)
             {
                 if (x[i] > x[j])
                 {
