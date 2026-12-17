@@ -2,7 +2,7 @@
 
 void okumat(float x[][100]);
 void yazmat(float x[][100]);
-void transpoz(float x[][100]);
+void transpos(float x[][100]);
 
 int n = 3;
 int m = 2;
@@ -14,14 +14,14 @@ int main(void)
     okumat(veri);
     yazmat(veri);
 
-    transpoz(veri);
-    printf("\nTranspoz:\n");
+    transpos(veri);
+    printf("\nTranspos:\n");
     yazmat(veri);
 
     return 0;
 }
 
-void transpoz(float x[][100])
+void transpos(float x[][100])
 {
     float y[100][100];
 
