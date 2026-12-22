@@ -9,9 +9,9 @@ int n;
 float x[100];
 float ek();
 
+// sorunun cevap kismi
 int main(void)
 {
-
     printf("n=");
     scanf("%d", &n);
 
@@ -28,6 +28,7 @@ int main(void)
     return 0;
 }
 
+// soruda verilen fonksiyon
 float ek()
 {
     float a;
